@@ -1,0 +1,14 @@
+C:\Users\artem\source\repos\nooooooooooo\nooooooooooo\bin\Debug\net8.0\nooooooooooo.exe
+C:\Users\artem\source\repos\nooooooooooo\nooooooooooo\bin\Debug\net8.0\nooooooooooo.deps.json
+C:\Users\artem\source\repos\nooooooooooo\nooooooooooo\bin\Debug\net8.0\nooooooooooo.runtimeconfig.json
+C:\Users\artem\source\repos\nooooooooooo\nooooooooooo\bin\Debug\net8.0\nooooooooooo.dll
+C:\Users\artem\source\repos\nooooooooooo\nooooooooooo\bin\Debug\net8.0\nooooooooooo.pdb
+C:\Users\artem\source\repos\nooooooooooo\nooooooooooo\obj\Debug\net8.0\nooooooooooo.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\artem\source\repos\nooooooooooo\nooooooooooo\obj\Debug\net8.0\nooooooooooo.AssemblyInfoInputs.cache
+C:\Users\artem\source\repos\nooooooooooo\nooooooooooo\obj\Debug\net8.0\nooooooooooo.AssemblyInfo.cs
+C:\Users\artem\source\repos\nooooooooooo\nooooooooooo\obj\Debug\net8.0\nooooooooooo.csproj.CoreCompileInputs.cache
+C:\Users\artem\source\repos\nooooooooooo\nooooooooooo\obj\Debug\net8.0\nooooooooooo.dll
+C:\Users\artem\source\repos\nooooooooooo\nooooooooooo\obj\Debug\net8.0\refint\nooooooooooo.dll
+C:\Users\artem\source\repos\nooooooooooo\nooooooooooo\obj\Debug\net8.0\nooooooooooo.pdb
+C:\Users\artem\source\repos\nooooooooooo\nooooooooooo\obj\Debug\net8.0\nooooooooooo.genruntimeconfig.cache
+C:\Users\artem\source\repos\nooooooooooo\nooooooooooo\obj\Debug\net8.0\ref\nooooooooooo.dll
